@@ -1,7 +1,7 @@
 public class Customer {
-    long ID;
-    String name;
-    String surname;
+    private long ID;
+    private String name;
+    private String surname;
 
 
 
